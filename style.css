@@ -149,8 +149,7 @@
   width: 100%;
   max-width: 400px;
   border-radius: 10px;
-  /* bring image to front */
-  mix-blend-mode: color-burn;
+
 }
 
 /* .circle {
@@ -487,4 +486,5 @@
     width: 40%;
     }
 }
+
 
