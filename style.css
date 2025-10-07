@@ -141,7 +141,7 @@
   flex: 1;
   min-width: 300px;
   text-align: center;
-  mix-blend-mode: multiply;
+
 }
 
 .hero-image img {
@@ -149,7 +149,7 @@
   width: 100%;
   max-width: 400px;
   border-radius: 10px;
-
+  mix-blend-mode: multiply;
 }
 
 
@@ -476,6 +476,7 @@
     width: 40%;
     }
 }
+
 
 
 
